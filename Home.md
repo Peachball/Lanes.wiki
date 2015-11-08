@@ -8,6 +8,7 @@ In this game, you are a bird thing and you are trying to dodge red blocks and bl
 In order for you to change your lane to another lane, you can either click the corresponding number, or use the arrow keys to go up or down.
 
 There are also 4 different things you will encounter as you are dodging obstacles.
+
 1. The red cube
 2. The black monster
 3. The black up arrow inside a yellow square
@@ -15,6 +16,7 @@ There are also 4 different things you will encounter as you are dodging obstacle
 5. The ammo crate
 
 So, what do these items do?
+
 1. The red cube will simply kill you the moment it touches you.
 2. The black monster will do the same
 3. The picture that is literally a black arrow inside a yellow square is a powerup that makes you shoot a ton o bullets in 3 seconds. These bullets will go through red cubes and destroy black monsters upon touching them
