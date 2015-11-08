@@ -1,9 +1,9 @@
 Welcome to "Lanes"!
 
 In this game, you are a bird thing and you are trying to dodge red blocks and black monsters that are flying at you. There are 3 "lanes" in this game:
-The top (1)
-The middle (2)
-The bottom (3)
+* The top (1)
+* The middle (2)
+* The bottom (3)
 
 In order for you to change your lane to another lane, you can either click the corresponding number, or use the arrow keys to go up or down.
 
@@ -24,10 +24,10 @@ So, what do these items do?
 
 
 Control List:
-(1) Switch to lane 1
-(2) Switch to lane 2
-(3) Switch to lane 3
-(4) Activate bomb
-(Up) Move up a lane
-(Down) Move down a lane
-(Space) Shoot bullet
+* (1) Switch to lane 1
+* (2) Switch to lane 2
+* (3) Switch to lane 3
+* (4) Activate bomb
+* (Up) Move up a lane
+* (Down) Move down a lane
+* (Space) Shoot bullet
