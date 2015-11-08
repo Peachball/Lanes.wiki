@@ -7,6 +7,8 @@ In this game, you are a bird thing and you are trying to dodge red blocks and bl
 
 In order for you to change your lane to another lane, you can either click the corresponding number, or use the arrow keys to go up or down.
 
+
+
 There are also 4 different things you will encounter as you are dodging obstacles.
 
 1. The red cube
@@ -14,6 +16,8 @@ There are also 4 different things you will encounter as you are dodging obstacle
 3. The black up arrow inside a yellow square
 4. The bomb
 5. The ammo crate
+
+
 
 So, what do these items do?
 
